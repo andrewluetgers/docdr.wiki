@@ -8,3 +8,4 @@ In short these algorithms performs admirably in situations such as locally shade
 
 Nick will often catch faint and thin features that Wolf will miss. Wolf can be less noisy. Both are often lighter and thinner than Otsu but then again also much more usable in many cases.
 
+<img width="801" alt="compare" src="https://cloud.githubusercontent.com/assets/232036/18606757/635bc052-7c7e-11e6-84df-0527e14cd772.png">
