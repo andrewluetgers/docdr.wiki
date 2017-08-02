@@ -1,12 +1,12 @@
 # API Reference
 
-This is the API reference of DocumentVision. It lists all functions that can be called, documents the parameters and provides small code snippets to facilitate learning.
+This is the API reference of Docdr. It lists all functions that can be called, documents the parameters and provides small code snippets to facilitate learning.
 
 **Note: Since the API is far from final, this page is a work in progress.**
 
 ## Box
 
-Boxes are convinience objects:
+Boxes are convenience objects:
 
 ```javascript
 {
